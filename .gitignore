@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+models/*.yml
+models/*.json
+data/faces/*
+!data/faces/.gitkeep
+!models/.gitkeep
